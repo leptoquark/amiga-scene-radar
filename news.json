@@ -1,1 +1,150 @@
-{"updated":"In attesa del primo aggiornamento GitHub Actions","items":[]}
+{
+  "updated": "2026-12-09T12:05+00:00",
+  "items": [
+    {
+      "id": "73926ff769d39c7c",
+      "title": "Trojan - 1986 Arcade Beat em up is still coming soon to the Amiga(AGA)!",
+      "summary": "Possibly the best news for this morning and one I really think is going to get those jaws dropping *AGAIN* throughout the Amiga community, as trawling the EAB forums, we have found out that the Arcade version of Trojan by Capcom, is still coming to the Commodore Amiga as an AGA port by skyzoo73. A game that can be seen in this latest footage showin",
+      "date": "2026-12-09",
+      "category": "Giochi",
+      "tags": [
+        "AGA"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2024/01/trojan-1986-arcade-beat-em-up-is-still.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "2a796e55e1ec8c26",
+      "title": "Victor Loomes - A rather rare Amiga adventure game gets an English translation!",
+      "summary": "It has been some time since we've seen any translations on the site, so here's rickyderocher’s English translation of Victor Loomes. Originally distributed only in German as a promotional giveaway by the building society LBS, this unusual point-and-click adventure is finally accessible to English-speaking players. The game kicks off in the 1920s, c",
+      "date": "2026-12-08",
+      "category": "Giochi",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/victor-loomes-rather-rare-amiga.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "8cf9e3280ae5d5a3",
+      "title": "Jaguar XJ220 - Classic racing game gets two Amiga enhancements [UPDATE]",
+      "summary": "Looking through X I've just found out that Mathew Smith is giving the 1992 Commodore Amiga classic Jaguar XJ220 a feature packed Amiga AGA overhaul. Built directly on top of the original game engine, this upgraded edition takes advantage of the AGA chipset to deliver much richer 24-bit colour palettes and sharper, reworked car sprites, all running ",
+      "date": "2026-12-06",
+      "category": "Sviluppo",
+      "tags": [
+        "AGA"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/jaguar-xj220-classic-racing-game-is.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "bd32984a9048214c",
+      "title": "Ghouls n Ghosts - Could the Sega Mega Drive version run smoothly if it was ported to the Amiga OCS?",
+      "summary": "In 1988 Capcom released one of the finest Arcade games ever to grace the gaming scene, and that game was the incredible Ghouls 'n Ghosts which appeared on lots of different systems. It is a game that if you haven't played it, you are seriously missing out! So as a shout out to that awesome game of which I have played a lot, we have just found out t",
+      "date": "2026-12-06",
+      "category": "Giochi",
+      "tags": [
+        "OCS/ECS"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/ghouls-n-ghosts-could-sega-mega-drive.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "c7829e224731644a",
+      "title": "Mundialito 3 - Love Football/Soccer then check out this new Commodore Amiga game by Acne Production",
+      "summary": "Acne Production has revealed Mundialito 3, a high-energy sequel born from a lifelong passion for the beautiful game. Built with a \"retro-first\" mindset, this title aims to recapture the frenetic, wide-eyed joy of childhood gaming. Mundialito 3 promises a massive roster of 32 international teams all vying for championship glory. Furthermore there's ",
+      "date": "2026-12-06",
+      "category": "Giochi",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/mundialito-3-love-footballsoccer-then.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "b98283b2f4197d96",
+      "title": "Cyber Blast X - A Hired Guns and Space Hulk mash up for the Commodore Amiga [UPDATE]",
+      "summary": "Put aside your arcade platformers and shoot 'em ups as do we have a treat for you! As if you loved playing either Hired Guns or Space Hulk on the Amiga, then come and check out the previously released game of 'Cyber Blast X'. An Amiga game that has creatures to kill, rooms to explore, puzzle solving, and the ability to destroy walls as you progress",
+      "date": "2026-12-06",
+      "category": "Sviluppo",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2025/11/cyber-blast-x-hired-guns-and-space-hulk.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "768f4d99bc435d80",
+      "title": "RoboCop Arcade+ - Arcade to Amiga AGA conversion of Data East’s 1998 classic!",
+      "summary": "Another RoboCop version has appeared, as Ranx has made available for testing RoboCop Arcade+ AGA. Built from the ground up for a stock Commodore Amiga 1200 with 2 MB of Chip RAM, the project was born out of a desire to fix the disappointment left by Ocean’s original home port. Following up on an earlier Amiga 500 version, Ranx tapped into the A1200",
+      "date": "2026-12-05",
+      "category": "Giochi",
+      "tags": [
+        "AGA"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/robocop-arcade-arcade-conversion-of.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "758c4ed58b0cb5f4",
+      "title": "Hopper Robo 512 - A 1983 Sega arcade platformer, available for the Amiga 500 via AI/Peppe74",
+      "summary": "A late night news article as developer Peppe74 has recently released Hopper Robo 512, a faithful port of Sega’s quirky 1983 arcade platformer. The game drops players into the metallic boots of a nimble little robot navigating industrial stages packed with ramps, springs, moving gears, and ledges. It is all about precision platforming—leaping across",
+      "date": "2026-12-05",
+      "category": "Giochi",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/hopper-robo-512-1983-sega-arcade.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "f301965c1cd2e794",
+      "title": "Civilization II is unofficially coming to the Commodore Amiga via AI/ghera",
+      "summary": "Developer ghera has just unveiled an unofficial port of Sid Meier’s Civilization II for the Commodore Amiga. Built with heavy AI assistance by the creator, who first cut his coding teeth on the platform as a kid—the project takes a clever technical route rather than rewriting the classic from scratch. Because the 1997 MacSoft/WizardWorks release in",
+      "date": "2026-12-04",
+      "category": "Sviluppo",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/civilization-ii-is-unofficially-coming.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "0e9d8290f92bdbbe",
+      "title": "GEOBLASTER - A rather cool Geometry Wars clone for the Amiga via AI/Boingballs",
+      "summary": "A Geometry Wars clone called GeoBlaster has appeared via AI and Boingballs. Taking clear inspiration from modern twin-stick classics, the game drops you into a reactive, physically deforming neon grid where the floor literally ripples and bends under the weight of your firepower. You will dodge relentless enemy formations, fight your way out of gra",
+      "date": "2026-12-03",
+      "category": "Giochi",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/geoblaster-rather-cool-geometry-wars.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "54aaa03fbcf7c2b5",
+      "title": "Master of Magic - An AmigaOS 68k port of a classic Microprose Strategy game by AI/Grzegorz Korycki {WIP}",
+      "summary": "Grzegorz Korycki—working alongside AI—has unveiled a native AmigaOS 68k port of the beloved 1994 Microprose and Simtex title Master of Magic. Built from jbalcomb’s ReMoM C source code reconstruction, this conversion runs on both AGA chipsets and 8-bit RTG screens (via CyberGraphX or Picasso96) while leaving Workbench active in the background. To ge",
+      "date": "2026-12-02",
+      "category": "Giochi",
+      "tags": [
+        "AGA",
+        "68k"
+      ],
+      "score": 88,
+      "url": "https://www.indieretronews.com/2026/12/master-of-magic-amigaos-68k-port-of.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "d2cb83d89ec1271c",
+      "title": "Mighty Bomb Jack — Tecmo's NES platformer comes to the ZX Spectrum 128K via AI/Kirby2000",
+      "summary": "Developer kirby2000 has brought Tecmo’s classic NES platformer Mighty Bomb Jack to the ZX Spectrum 128K. Released as an unofficial, non-commercial conversion created with the help of AI, this port packs the entire sprawling pyramid adventure onto Sir Clive’s beloved 8-bit machine. Players once again guide Jack through 16 main rounds—spanning 255 in",
+      "date": "2026-12-02",
+      "category": "Sviluppo",
+      "tags": [
+        "AGA"
+      ],
+      "score": 76,
+      "url": "https://www.indieretronews.com/2026/12/mighty-bomb-jack-tecmos-nes-platformer.html",
+      "source": "Indie Retro News"
+    }
+  ]
+}
