@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T12:05+00:00",
+  "updated": "2026-12-10T02:57+00:00",
   "items": [
     {
       "id": "73926ff769d39c7c",
@@ -12,6 +12,19 @@
       ],
       "score": 84,
       "url": "https://www.indieretronews.com/2024/01/trojan-1986-arcade-beat-em-up-is-still.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "b00aefce2fce8329",
+      "title": "Bosconian500 - Namco's 1981 multi-directional arcade shooter unofficially arrives on the Amiga via AI/ELMGames",
+      "summary": "ELMGames has released an unofficial native conversion of Namco’s 1981 multi-directional space shooter, Bosconian, for the Commodore Amiga. Rather than building an imitation from scratch, the developer used AI-assisted tools to translate the original arcade machine's three Z80 CPUs and custom score coprocessor directly into Motorola 68000 code. The ",
+      "date": "2026-12-09",
+      "category": "Sviluppo",
+      "tags": [
+        "68k"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/bosconian500-namcos-1981-multi.html",
       "source": "Indie Retro News"
     },
     {
