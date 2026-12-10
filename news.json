@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-10T02:57+00:00",
+  "updated": "2026-12-10T22:32+00:00",
   "items": [
+    {
+      "id": "c078173ac4b54448",
+      "title": "Sunset Riders - Konami's 1991 arcade game Sunset Riders is in dev for Amiga 1200 by CodyJarrett using AI",
+      "summary": "Konami’s classic 1991 arcade run-and-gun shooter Sunset Riders is coming over to the Commodore Amiga 1200 by CodyJarrett, who utilized AI to help translate the original 68000 arcade code instruction-by-instruction into native 68020 assembly. Built around the two-player US arcade cabinet, the port will hopefully replicate the full experience—includi",
+      "date": "2026-12-10",
+      "category": "Giochi",
+      "tags": [
+        "68k"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/sunset-riders-konamis-1991-arcade-game.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "3907e5744042f3d9",
+      "title": "Dungeon Myths: The Sewers of Stonehaven - An in-dev real-time, first-person dungeon crawler RPG for the Amiga and PC!",
+      "summary": "Fans of classic dungeon crawlers might like this news update, as Axel of Fancy Factory has announced Dungeon Myths: The Sewers of Stonehaven, an in-development, first-person dungeon crawler created for the Commodore Amiga and PC. The game channels the spirit of early-1990s Westwood classics while carving out its own distinct identity. Instead of ma",
+      "date": "2026-12-10",
+      "category": "Sviluppo",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/dungeon-myths-sewers-of-stonehaven-in.html",
+      "source": "Indie Retro News"
+    },
     {
       "id": "73926ff769d39c7c",
       "title": "Trojan - 1986 Arcade Beat em up is still coming soon to the Amiga(AGA)!",
