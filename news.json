@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-10T22:32+00:00",
+  "updated": "2026-12-11T14:58+00:00",
   "items": [
+    {
+      "id": "32cb8a90a52fa87a",
+      "title": "Gravitar - A 1982 multidirectional shooter gets an Amiga port via AI/JOTD",
+      "summary": "JOTD has just brought the notoriously brutal 1982 Atari arcade classic Gravitar over to the Commodore Amiga, marking the first time the multidirectional shooter has been unofficially playable on the system since its original coin-op and 1983 Atari 2600 releases. Built by disassembling the original arcade game and merging it with preserved source co",
+      "date": "2026-12-11",
+      "category": "Giochi",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/gravitar-1982-multidirectional-shooter.html",
+      "source": "Indie Retro News"
+    },
     {
       "id": "c078173ac4b54448",
       "title": "Sunset Riders - Konami's 1991 arcade game Sunset Riders is in dev for Amiga 1200 by CodyJarrett using AI",
