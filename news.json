@@ -1,6 +1,50 @@
 {
-  "updated": "2026-12-13T04:21+00:00",
+  "updated": "2026-12-13T21:25+00:00",
   "items": [
+    {
+      "id": "3247ab2fbbc5e79d",
+      "title": "Cactstyle - Tales Of Also - A lovely XMAS demo for the Commodore Amiga!",
+      "summary": "Commodore Amiga owners here's a festive treat to boot up this holiday season, as developer Mute . Ink has just dropped a playable XMAS demo for Cactstyle - Tales Of Also (The Story Of Freestyle - Tales Of Itch Side B). Fit for Christmas, the release acts as a companion piece to the earlier Amiga title Freestyle - Tales Of Itch. While the original g",
+      "date": "2026-12-13",
+      "category": "Sviluppo",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/cactstyle-tales-of-also-lovely-xmas.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "fd84ac44773d6668",
+      "title": "Altered Beast - A new conversion of Sega's 1988 coin-op for the Commodore Amiga via AI/GuruVision",
+      "summary": "GuruVision has rolled out a massive update for its ground-up Commodore Amiga AI conversion of Sega’s 1988 coin-op classic, Altered Beast. Rather than basing the project on the lacklustre 1989 home port, this version is built directly from the original Sega System 16B arcade cabinet—and remarkably, it runs on a standard Amiga 500 with just 1 MB of R",
+      "date": "2026-12-13",
+      "category": "Giochi",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/altered-beast-new-conversion-of-segas.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "f880b76974a830a0",
+      "title": "Ghouls 'n Ghosts - CFou! also sets out to improve an Amiga port of an Arcade classic {WIP}",
+      "summary": "The 1989 Commodore Amiga port of Capcom’s arcade classic Ghouls 'n Ghosts looks to be getting a face-lift courtesy of CFou!. While the original Software Creations port—published by U.S. Gold—was a respectable attempt for its time, it famously suffered from a common issue among era-specific ports by failing to utilise any of the Amiga’s powerful cus",
+      "date": "2026-12-13",
+      "category": "Giochi",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/ghouls-n-ghosts-cfou-also-sets-out-to.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "abf4ea1d918963a1",
+      "title": "220 - A rather cool browser based homage to the Amiga racer Jaguar XJ220",
+      "summary": "If you miss the golden era of 16-bit arcade racers, a newly released browser game called 220 is ready to take you right back to 1992. Created by shotokan_111, the title serves as a playable love letter to Core Design’s Commodore Amiga classic, Jaguar XJ220. Rather than simply porting the old code, the developer crafted brand-new car sprites, dashbo",
+      "date": "2026-12-13",
+      "category": "Giochi",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/220-rather-cool-browser-based-homage-to.html",
+      "source": "Indie Retro News"
+    },
     {
       "id": "a13f11296380fa14",
       "title": "Penguin Adventure - A conversion based on the original 1986 MSX version for the Commodore Amiga 500",
