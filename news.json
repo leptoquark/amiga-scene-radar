@@ -1,6 +1,33 @@
 {
-  "updated": "2026-12-12T09:29+00:00",
+  "updated": "2026-12-13T04:21+00:00",
   "items": [
+    {
+      "id": "a13f11296380fa14",
+      "title": "Penguin Adventure - A conversion based on the original 1986 MSX version for the Commodore Amiga 500",
+      "summary": "Here's another Amiga game for you all, as Peppe74 has brought Konami’s beloved 1986 MSX hit Penguin Adventure to the Commodore Amiga 500. Serving as the expanded sequel to Antarctic Adventure, this faithful conversion puts players back in control of Penta on a race against the clock to rescue Princess Penguette and track down the Golden Apple. Acro",
+      "date": "2026-12-12",
+      "category": "Giochi",
+      "tags": [
+        "AGA"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/penguin-adventure-conversion-based-on.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "a3046de4cd8df942",
+      "title": "Alien vs Predator AGA - Rebellion's 1994 Jaguar classic, rebuilt for the Commodore Amiga AGA",
+      "summary": "Developer MrDig has unveiled a playable port of Rebellion’s iconic 1994 Atari Jaguar shooter, Alien vs Predator. Rather than building a fan remake from the ground up, MrDig has taken the original 68000 game code straight from the Jaguar cartridge and re-assembled it to run on a new custom Amiga engine. This means all the authentic levels, weapons, ",
+      "date": "2026-12-12",
+      "category": "Giochi",
+      "tags": [
+        "AGA",
+        "68k"
+      ],
+      "score": 88,
+      "url": "https://www.indieretronews.com/2026/12/alien-vs-predator-aga-rebellions-1994.html",
+      "source": "Indie Retro News"
+    },
     {
       "id": "32cb8a90a52fa87a",
       "title": "Gravitar - A 1982 multidirectional shooter gets an Amiga port via AI/JOTD",
