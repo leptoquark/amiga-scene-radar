@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-14T13:57+00:00",
+  "updated": "2026-12-15T13:52+00:00",
   "items": [
+    {
+      "id": "147b1f59576a357b",
+      "title": "Marble Madness 2 - A cancelled arcade game from 1990 gets a AI/JOTD Amiga port {WIP}",
+      "summary": "The cancelled 1990 arcade sequel Marble Madness 2 which was unavailable until two years ago when one of the 3 owners of a working cabinet gave permission to dump the roms, is heading to the Commodore Amiga, courtesy of JOTD. Although JOTD had wanted to tackle the project after finishing his Bad Dudes port, the complex Atari VAD display hardware ori",
+      "date": "2026-12-15",
+      "category": "Giochi",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/marble-madness-2-cancelled-arcade-game.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "44fd22927cda045a",
+      "title": "Ultima Trilogy – Amiga AGA Enhanced Edition via AI/thall72",
+      "summary": "Welcome to a new release by thall72 called the 'Ultima Trilogy – Amiga AGA Enhanced Edition'. This project brings the obscure 1990 Japanese FM Towns compilation to Commodore's AGA, fully translated into English for the first time. While Origin Systems originally brought Ultima III through VI to the platform back in the eighties and nineties, Ultima",
+      "date": "2026-12-15",
+      "category": "Sviluppo",
+      "tags": [
+        "AGA"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/ultima-trilogy-amiga-aga-enhanced.html",
+      "source": "Indie Retro News"
+    },
     {
       "id": "3247ab2fbbc5e79d",
       "title": "Cactstyle - Tales Of Also - A lovely XMAS demo for the Commodore Amiga!",
