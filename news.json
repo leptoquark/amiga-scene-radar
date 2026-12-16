@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-16T08:30+00:00",
+  "updated": "2026-12-16T21:00+00:00",
   "items": [
+    {
+      "id": "20f34caf4259b64d",
+      "title": "Atomic Bomberman Fan Rewrite AGA 020 for the Amiga",
+      "summary": "GoldenCode (known to old university pals as \"Inqui\") has finalized the development of the 68k Commodore Amiga port of the Atomic Bomberman Fan Rewrite. The project originally began back in 2011 after a nostalgic university reunion revealed just how broken and unstable the late-90s PC classic had become on modern Windows machines. Frustrated by cons",
+      "date": "2026-12-16",
+      "category": "Sviluppo",
+      "tags": [
+        "AGA",
+        "68k"
+      ],
+      "score": 88,
+      "url": "https://www.indieretronews.com/2026/12/atomic-bomberman-fan-rewrite-aga-020-is.html",
+      "source": "Indie Retro News"
+    },
     {
       "id": "147b1f59576a357b",
       "title": "Marble Madness 2 - A cancelled arcade game from 1990 gets a AI/JOTD Amiga port {WIP}",
