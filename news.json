@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-17T05:45+00:00",
+  "updated": "2026-12-17T12:55+00:00",
   "items": [
+    {
+      "id": "48d1a7a475585573",
+      "title": "Krondor AGA - A classic DOS RPG as an Amiga Enhanced Engine",
+      "summary": "Krondor AGA/RTG 1.0.67, a native Amiga engine from Amiga_Fibi, brings the classic RPG Betrayal at Krondor to Amiga OS without relying on DOS emulation. According to the creator, the build targets smoother frame rates on AGA and RTG setups and lets you toggle mid-game between the original 320×200 look and an expanded 320×240 view with 40 extra verti",
+      "date": "2026-12-17",
+      "category": "Giochi",
+      "tags": [
+        "AGA",
+        "Emulazione"
+      ],
+      "score": 88,
+      "url": "https://www.indieretronews.com/2026/12/krondor-aga-classic-dos-rpg-as-amiga.html",
+      "source": "Indie Retro News"
+    },
     {
       "id": "20f34caf4259b64d",
       "title": "Atomic Bomberman Fan Rewrite AGA 020 for the Amiga",
