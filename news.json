@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:55+00:00",
+  "updated": "2026-12-17T22:00+00:00",
   "items": [
     {
       "id": "48d1a7a475585573",
@@ -13,6 +13,30 @@
       ],
       "score": 88,
       "url": "https://www.indieretronews.com/2026/12/krondor-aga-classic-dos-rpg-as-amiga.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "1cbec4146edb4a35",
+      "title": "Lemmings Enhanced (Amiga/CD32/CDTV) & Lemmings Let's Groove - An Amiga double bonanza!",
+      "summary": "Lemmings Let's Groove! isn't a standalone release, but a cross-platform audio patch—credited to Jim Redfern (shared under the handle alk_titan)—for the PAL Commodore Amiga version of Lemmings that pulls multiple system soundtracks onto the Amiga's sound chip. Alongside the original Amiga score, it brings in level music from the Commodore 64, Atari ",
+      "date": "2026-12-17",
+      "category": "Sviluppo",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/lemmings-enhanced-amigacd32cdtv.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "f6eae7172887e29c",
+      "title": "Mikie 512 - Complete Arcade Edition for the Commodore Amiga by AI/Peppe74",
+      "summary": "Mikie 512 – Complete Arcade Edition has arrived! A fresh homebrew conversion for the Commodore Amiga developed by Peppe74. Built to run smoothly on a standard Amiga 500 or 1000 with just 512K of RAM and an OCS chipset, this port captures all the chaotic 1984 schoolyard action of the original coin-op. Retrogamers who remember this classic can once a",
+      "date": "2026-12-17",
+      "category": "Giochi",
+      "tags": [
+        "OCS/ECS"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/mikie-512-complete-arcade-edition-for.html",
       "source": "Indie Retro News"
     },
     {
