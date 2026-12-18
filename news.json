@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-18T12:36+00:00",
+  "updated": "2026-12-18T21:55+00:00",
   "items": [
+    {
+      "id": "8ad78620ad445c6d",
+      "title": "FASTER - A super-fast and silky-smooth racing game for the Atari STE by Jonathan Thomas gets an Amiga version! [AGA UPDATE]",
+      "summary": "Glorious news Amiga owners, as we've just found out through Twitter, that Jonathan Thomas has brought over the super fast and silky smooth facing game of 'FASTER' from the Atari STE over to the Commodore Amiga. As in the words of the creator about the STE version \"Don't expect endless game modes, achievements, tutorials or cutscenes - this is pure,",
+      "date": "2026-12-18",
+      "category": "Demoscene",
+      "tags": [
+        "AGA"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/11/faster-super-fast-and-silky-smooth.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "d978d53be3c48a0d",
+      "title": "Dandy Remake Amiga - An unofficial Amiga remake of the 1986 ZX Spectrum classic",
+      "summary": "The latest release for today is 'Dandy Remake', an unofficial Commodore Amiga 500 overhaul of the 1986 ZX Spectrum top down dungeon crawler from developer IcarusLab. This latest release trades 8-bit colour clash for hand-crafted pixel art and four-channel tracker music. Players descend through 18 floors and 192 rooms either solo as Thor or alongsid",
+      "date": "2026-12-18",
+      "category": "Sviluppo",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/dandy-remake-amiga-unofficial-amiga.html",
+      "source": "Indie Retro News"
+    },
     {
       "id": "48d1a7a475585573",
       "title": "Krondor AGA - A classic DOS RPG as an Amiga Enhanced Engine",
