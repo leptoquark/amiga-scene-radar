@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-20T04:53+00:00",
+  "updated": "2026-12-20T12:04+00:00",
   "items": [
+    {
+      "id": "902e90330d25bf90",
+      "title": "Knights of the Round - A fantastic Arcade game is getting an unofficial AI/sebagiova Amiga AGA port",
+      "summary": "An unofficial Amiga AGA port of Knights of the Round, developed by sebagiova with AI-assisted coding, is in the works! Bringing Capcom's 1991 arcade brawler to the Amiga 1200. Rewritten in 68020 assembly after studying the coin-op original, this fan conversion lets you step into the boots of Arthur, Lancelot, or Perceval—solo or with a mate—and fig",
+      "date": "2026-12-20",
+      "category": "Giochi",
+      "tags": [
+        "AGA"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/knights-of-round-fantastic-arcade-game.html",
+      "source": "Indie Retro News"
+    },
     {
       "id": "8099978d8fc1467d",
       "title": "Archon's Annual Archery Axe Travaganza - A charming action game for your Amiga!",
