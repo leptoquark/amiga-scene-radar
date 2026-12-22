@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T13:54+00:00",
+  "updated": "2026-12-22T23:00+00:00",
   "items": [
     {
       "id": "cbfbc66843e194a8",
@@ -10,6 +10,20 @@
       "tags": [],
       "score": 80,
       "url": "https://www.indieretronews.com/2026/12/wings-of-fear-ii-fantastic-shoot-em-up.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "e8c9dd247eaf0971",
+      "title": "Xenon 2 Megablast - Manic retro shoot 'em up gets a 50fps Amiga AGA patch via sviru",
+      "summary": "If you spent the year 1989 blasting your way through Xenon 2: Megablast—the iconic shoot-'em-up from The Bitmap Brothers that landed on everything from the Amiga and Atari ST to the IBM PC, Sega Master System, Mega Drive, and Sharp X68000—then there is a major new upgrade worth checking out over on the English Amiga Board (EAB) forums. Developer sv",
+      "date": "2026-12-22",
+      "category": "Sviluppo",
+      "tags": [
+        "AGA",
+        "68k"
+      ],
+      "score": 88,
+      "url": "https://www.indieretronews.com/2026/12/xenon-2-megablast-manic-retro-shoot-em.html",
       "source": "Indie Retro News"
     },
     {
