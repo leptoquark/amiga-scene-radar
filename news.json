@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-21T15:02+00:00",
+  "updated": "2026-12-22T00:28+00:00",
   "items": [
+    {
+      "id": "ade254c9fb3696e9",
+      "title": "Road Fighter - Konami’s 1984 arcade racer comes to the Amiga 500",
+      "summary": "Konami’s 1984 arcade racer Road Fighter has arrived on the Amiga as a full-speed showcase built around Modern Vintage Gamer’s challenge to get the coin-op classic running properly on original OCS hardware. The gameplay keeps every bit of its original edge as well, forcing players to tear through each stage before the clock or fuel tank hits zero wh",
+      "date": "2026-12-21",
+      "category": "Giochi",
+      "tags": [
+        "OCS/ECS"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/road-fighter-konamis-1984-arcade-racer.html",
+      "source": "Indie Retro News"
+    },
     {
       "id": "902e90330d25bf90",
       "title": "Knights of the Round - A fantastic Arcade game is getting an unofficial AI/sebagiova Amiga AGA port",
