@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T13:39+00:00",
+  "updated": "2026-12-23T22:52+00:00",
   "items": [
     {
       "id": "179bc77edbd16a9c",
@@ -10,6 +10,43 @@
       "tags": [],
       "score": 80,
       "url": "https://www.indieretronews.com/2026/12/christmas-defender-defender-inspired.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "7e30919ef93c79fd",
+      "title": "Ghouls 'n Ghosts - Modern Vintage Gamer releases a much improved Amiga OCS port of an Arcade classic!",
+      "summary": "Modern Vintage Gamer has rolled out a native Commodore Amiga port of the Mega Drive/Genesis version of Ghouls 'n Ghosts, aiming to give the arcade classic a far stronger showing on the machine than players are used to. Across all three editions—backed by PAL and NTSC support plus a choice between the Genesis score and Tim Follin's soundtrack—the fi",
+      "date": "2026-12-23",
+      "category": "Giochi",
+      "tags": [
+        "OCS/ECS"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/ghouls-n-ghosts-modern-vintage-gamer.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "7447fcb0fb996180",
+      "title": "Toki C64 Remastered - Another big hitter appears on IndieRetroNews it looks AWESOME! (Download NOW)",
+      "summary": "Toki was an awesome arcade shooter platformer that was released way back in 1989 by a designer by the name of Akira Sakuma for systems such as the NES, Sega Mega Drive, Atari Lynx, Atari ST, Amiga & Commodore 64. In it you played as an enhanced Ape transformed from a Human that could shoot energy balls from his mouth defeating strange creatures and",
+      "date": "2026-12-23",
+      "category": "Sviluppo",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/toki-c64-remastered-another-big-hitter.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "cb471461b4545223",
+      "title": "Aircorgi - A Fort Apocalypse meets Airwolf kind of game for the Amiga, Atari 8-bit and C64 by AI/CorgiMind",
+      "summary": "Aircorgi: Tank's Cavern Rescue, a new release from CorgiMind for the Amiga AGA, Atari 8-bit, and Commodore 64, mashes it up with Fort Apocalypse and Airwolf with a corgi in the cockpit. Born out of fond childhood cave runs—and the lingering urge to hurl a joystick at the wall—the project arrives about 40 years late to settle a few old scores. You f",
+      "date": "2026-12-23",
+      "category": "Sviluppo",
+      "tags": [
+        "AGA"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/aircorgi-fort-apocalypse-meets-airwolf.html",
       "source": "Indie Retro News"
     },
     {
