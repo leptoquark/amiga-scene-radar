@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-25T13:38+00:00",
+  "updated": "2026-12-25T22:49+00:00",
   "items": [
+    {
+      "id": "416de0f5f9d1953f",
+      "title": "Akuji the Demon - A charming platformer as a port for the Amiga and Sega Mega Drive",
+      "summary": "IcarusLab has rolled out a fan port of Akuji the Demon for the Commodore Amiga and Sega Mega Drive, reimagining E. Hashimoto's (Buster) charming freeware Windows platformer. You step into the boots of a small, big-caped pink demon who has lost most of his powers, wandering through ruins, caves, forests, and an old castle to uncover abilities that u",
+      "date": "2026-12-25",
+      "category": "Demoscene",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/akuji-demon-charming-platformer-as-port.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "3be751206540f170",
+      "title": "Dragon Spirit - A 50fps enhanced AGA patch of a classic top down scrolling Amiga shoot 'em up!",
+      "summary": "Well this is glorious news and as a personal request of mine, Dragon Spirit from 1987 has been tweaked to be more enjoyable with 50fps, brighter colours and sound effects on both sides by sviru. This game was first released way back in 1987 by Namco as a top scrolling Dragon shoot em up and was ported over to many different systems such as the Amst",
+      "date": "2026-12-25",
+      "category": "Giochi",
+      "tags": [
+        "AGA"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/dragon-spirit-50fps-enhanced-aga-patch.html",
+      "source": "Indie Retro News"
+    },
     {
       "id": "179bc77edbd16a9c",
       "title": "Christmas Defender - Defender-inspired game for the Amiga via AI/qupe75",
