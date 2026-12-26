@@ -1,6 +1,19 @@
 {
-  "updated": "2026-12-25T22:49+00:00",
+  "updated": "2026-12-26T05:46+00:00",
   "items": [
+    {
+      "id": "dc1c0a67f1477fcb",
+      "title": "Amiga Phosphor Run AGA Enhanced - A rather cool Neon Vector styled Amiga racer by AI/Chrisgrc",
+      "summary": "Amiga Phosphor Run AGA Enhanced, the latest Commodore Amiga racer from developer Chrisgrc, brings bright coloured neon vectors to the Amiga 1200 and Amiga 4000. Originally built for the Atari STE as a throwback to old vector cabinets, this edition has been reworked around the AGA chipset with fresh colours, longer stages and an extra vehicle. Drive",
+      "date": "2026-12-26",
+      "category": "Sviluppo",
+      "tags": [
+        "AGA"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/amiga-phosphor-run-amiga-aga-enhanced.html",
+      "source": "Indie Retro News"
+    },
     {
       "id": "416de0f5f9d1953f",
       "title": "Akuji the Demon - A charming platformer as a port for the Amiga and Sega Mega Drive",
