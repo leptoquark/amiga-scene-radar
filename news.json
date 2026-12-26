@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T12:55+00:00",
+  "updated": "2026-12-26T21:44+00:00",
   "items": [
     {
       "id": "dc1c0a67f1477fcb",
@@ -12,6 +12,41 @@
       ],
       "score": 84,
       "url": "https://www.indieretronews.com/2026/12/amiga-phosphor-run-amiga-aga-enhanced.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "e47feca1ec73355f",
+      "title": "Banshee - An incredible Shoot 'em up gets a 50fps patch improvement via AI/Sviru",
+      "summary": "Core Design's incredible 1994 AGA shoot 'em up Banshee has received a 50fps WHDLoad patch from sviru, doubling the motion of planes, enemies, bullets, and explosions from 25fps while leaving the original rules, speed, and artwork intact. Pair that with AGA quarter-pixel sideways scrolling—gliding 1.5 pixels a frame instead of hopping 3 pixels every",
+      "date": "2026-12-26",
+      "category": "Demoscene",
+      "tags": [
+        "AGA"
+      ],
+      "score": 76,
+      "url": "https://www.indieretronews.com/2026/12/banshee-incredible-shoot-em-up-gets.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "cadae26203eb39be",
+      "title": "Sucker Kid - 90's Soccer Kid modernized with wide-screen PC support!",
+      "summary": "Almost There Games has released Sucker Kid, a widescreen and modernized reimplementation of Krisalis Software's 1993 Amiga platformer Soccer Kid. Set around the 1994 World Cup final, the premise kicks off when an alien pirate named Scab swipes the trophy, crashes into an asteroid and scatters the remains across England, Italy, Russia, Japan and the",
+      "date": "2026-12-26",
+      "category": "Giochi",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/sucker-kid-90s-soccer-kid-modernized.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "a57442dd46470617",
+      "title": "Full Void - Another World & Flashback inspiration in dev for Amiga and it looks rather decent!",
+      "summary": "OutOfTheBit has dropped a festive work-in-progress demo of Full Void for Commodore Amiga 1200 and 4000 owners, bringing the console and PC cinematic platformer back to the hardware that inspired it in the first place. Drawing on the spirit of classics like Another World and Flashback, the studio's free taster drops you into a bleak dystopian future",
+      "date": "2026-12-26",
+      "category": "Demoscene",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/full-void-another-world-flashback.html",
       "source": "Indie Retro News"
     },
     {
