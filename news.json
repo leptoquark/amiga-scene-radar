@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-28T06:15+00:00",
+  "updated": "2026-12-28T16:41+00:00",
   "items": [
+    {
+      "id": "94713d0bb3842f42",
+      "title": "Void Lancer - This upcoming Commodore Amiga Shoot 'em up via AI/Snow Team looks rather decent!",
+      "summary": "Snow-Team has unveiled VOID LANCER 3, a brand-new horizontal shoot 'em up scheduled to launch in January 2027 for the Commodore Amiga 1200. Following up two earlier Commodore 64 entries, the single-player AGA title is built to run at 50 frames per second in PAL on a completely stock A1200 with 2 MB of Chip RAM, requiring no accelerators, expansions",
+      "date": "2026-12-28",
+      "category": "Hardware",
+      "tags": [
+        "AGA"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/void-lancer-this-upcoming-commodore.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "d39f25e6a72ee723",
+      "title": "Truxton - A Mega Drive to Amiga AGA conversion has appeared via AI/sviru",
+      "summary": "Sviru has released a 50 fps WHDLoad AGA conversion of Truxton for the Commodore Amiga, bringing the Sega Mega Drive version of Toaplan's 1988 vertical shooter (known in Japan as Tatsujin) to a system that never got an official port. Originally released in arcades by Taito in Japan and Europe—and distributed by Midway in North America—the game puts ",
+      "date": "2026-12-28",
+      "category": "Giochi",
+      "tags": [
+        "AGA"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/truxton-mega-drive-to-amiga-aga.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "46bd8c2bf4fe88e6",
+      "title": "Rastan - Taito’s 1987 arcade game gets an AI/Sebagiova Amiga AGA conversion",
+      "summary": "Sebagiova has released an AI-assisted fan conversion of Taito's 1987 arcade classic Rastan for the Commodore Amiga 1200. Aimed at AGA machines equipped with Fast RAM and benchmarked at genuine A1200 speeds rather than relying on an overpowered emulator, the port covers all six worlds—each built around the outdoors, a castle, and a guardian's lair—w",
+      "date": "2026-12-28",
+      "category": "Giochi",
+      "tags": [
+        "AGA",
+        "Emulazione"
+      ],
+      "score": 88,
+      "url": "https://www.indieretronews.com/2026/12/rastan-taitos-1987-arcade-game-gets.html",
+      "source": "Indie Retro News"
+    },
     {
       "id": "0b52c11a9f088417",
       "title": "The Warlock of Firetop Mountain - Ian Livingstone and Steve Jackson's book unofficially arrives on the Amiga via AI/thall72",
