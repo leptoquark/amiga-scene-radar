@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:57+00:00",
+  "updated": "2026-12-29T23:31+00:00",
   "items": [
     {
       "id": "5eaacfb6e48cd347",
@@ -36,6 +36,17 @@
       ],
       "score": 84,
       "url": "https://www.indieretronews.com/2026/12/the-maze-of-galious-konamis-1987-msx.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "970a4118dcae0934",
+      "title": "Marble Madness - Now running at an almost flawless 25fps on a basic Amiga 500 with only 512K of chip RAM",
+      "summary": "A clever new memory patch from the YouTube channel Rob’s Stuff has given the classic 1986 Electronic Arts release of Marble Madness for the Commodore Amiga a bit of a performance push, aiming for a remarkably consistent 25fps on a stock PAL Amiga 500 with just 512K of Chip RAM. Spurred on by a challenge from our IndieRetroNews reader named MidWinte",
+      "date": "2026-12-29",
+      "category": "Sviluppo",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/marble-madness-now-running-at-almost.html",
       "source": "Indie Retro News"
     },
     {
