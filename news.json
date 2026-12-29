@@ -1,6 +1,43 @@
 {
-  "updated": "2026-12-29T01:49+00:00",
+  "updated": "2026-12-29T14:57+00:00",
   "items": [
+    {
+      "id": "5eaacfb6e48cd347",
+      "title": "BLAZE RETURNS - Kick ass in this new fighting game from Rick BZH",
+      "summary": "Developer Rick BzH has launched through itch io, Blaze Returns, an original one-player fighting game developed for the Commodore Amiga 500. Drawing inspiration from the golden age of arcade brawlers, the game brings this 16-bit combat brawler to the Commodore hardware across six distinct stages. Created in France by beat-'em-up fan Rick BzH as an u",
+      "date": "2026-12-29",
+      "category": "Giochi",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/blaze-returns-kick-ass-in-this-new.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "f693c6de0cf668f2",
+      "title": "Indiana Jones and the Last Crusade – Amiga AGA Enhanced Edition with 256 colours!",
+      "summary": "Another Amiga news story and it's not even the new year yet! As thall72 has released Indiana Jones and the Last Crusade – Amiga AGA Enhanced Edition, finally bringing the lush 256-colour visuals and CD soundtrack of Japan's 1990 FM Towns release to Commodore Amiga AGA. Back in 1989, Amiga owners only got the 32-colour edition of the graphic adventu",
+      "date": "2026-12-29",
+      "category": "Sviluppo",
+      "tags": [
+        "AGA"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/indiana-jones-and-last-crusade-amiga.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "d603be1e04259752",
+      "title": "The Maze of Galious - Konami's 1987 MSX classic (Knightmare II) comes to the Amiga 500 via AI/Peppe74",
+      "summary": "Peppe74 has converted over Konami's 1987 MSX classic The Maze of Galious (Knightmare II) to the Commodore Amiga in a faithful fan-made conversion developed to run on a stock Amiga 500 with just 512 KB of Chip RAM. According to the creator, the project statically recompiles the original Z80 game logic into 68000 code while rebuilding the graphics, s",
+      "date": "2026-12-29",
+      "category": "Hardware",
+      "tags": [
+        "68k"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2026/12/the-maze-of-galious-konamis-1987-msx.html",
+      "source": "Indie Retro News"
+    },
     {
       "id": "94713d0bb3842f42",
       "title": "Void Lancer - This upcoming Commodore Amiga Shoot 'em up via AI/Snow Team looks rather decent!",
