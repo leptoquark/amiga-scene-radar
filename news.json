@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T14:25+00:00",
+  "updated": "2026-12-31T23:31+00:00",
   "items": [
     {
       "id": "5ef84b62254b73e4",
@@ -36,6 +36,30 @@
       ],
       "score": 84,
       "url": "https://www.indieretronews.com/2026/12/r-type-ii-latest-sviru-50fps-aga.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "388c0ad765a42337",
+      "title": "Nikolav The Vampire - Another decent C64 game is here, and again NO AI!",
+      "summary": "The full release of Nikolav The Vampire, a promising new Commodore 64 platformer from Patagonia, has finally arrived via itch io—and, true to old-school form, it has zero AI-generated content. Something we've haven't seen for some time. After teasing us some time ago with an earlier demo, the team behind the game has dropped the finished build, put",
+      "date": "2026-12-31",
+      "category": "Demoscene",
+      "tags": [
+        "AGA"
+      ],
+      "score": 76,
+      "url": "https://www.indieretronews.com/2026/12/nikolav-vampire-another-decent-c64-game.html",
+      "source": "Indie Retro News"
+    },
+    {
+      "id": "437e177753cc6cd8",
+      "title": "Stunt Car Racer - Geoff Crammond's awesome Stunt racer gets a browser based overhaul via AI/Brimerland",
+      "summary": "Stunt Car Racer via the Stunt Car Racer .NET website has landed as a surprise remake of Geoff Crammond's 1989 Amiga classic, courtesy of developer AI and Brimerland. When the original first roared onto screens in the late 1980s, it stood out for its boost-fuelled, first-person driving and rollercoaster-like sky tracks packed with ramps, gaps and dr",
+      "date": "2026-12-31",
+      "category": "Sviluppo",
+      "tags": [],
+      "score": 80,
+      "url": "https://www.indieretronews.com/2026/12/stunt-car-racer-geoff-crammonds-awesome.html",
       "source": "Indie Retro News"
     },
     {
