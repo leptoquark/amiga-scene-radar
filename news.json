@@ -1,6 +1,19 @@
 {
-  "updated": "2027-01-02T06:00+00:00",
+  "updated": "2027-01-02T13:35+00:00",
   "items": [
+    {
+      "id": "41f4cf7ccad52940",
+      "title": "LOTUS TRILOGY (1, 2, 3) - Another 50FPS Amiga AGA enhancement patch from Sviru!",
+      "summary": "Here's another sviru news update, as he has just released a 50FPS AGA enhancement patch for the classic Lotus Trilogy. While the 1990 original was limited to a sluggish 25 frames per second inside a cramped 320x96 letterbox window, this WHDLoad release completely transforms the experience. By ditching the static garage graphic, the road now fills t",
+      "date": "2027-01-02",
+      "category": "Sviluppo",
+      "tags": [
+        "AGA"
+      ],
+      "score": 84,
+      "url": "https://www.indieretronews.com/2027/01/lotus-trilogy-1-2-3-another-50fps-amiga.html",
+      "source": "Indie Retro News"
+    },
     {
       "id": "237b86a91e7a597f",
       "title": "KING OF DRAGONS - Capcom's Arcade fantasy beat 'em up comes to the Amiga 1200 via AI/sebagiova",
